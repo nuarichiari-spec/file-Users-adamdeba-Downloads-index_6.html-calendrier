@@ -1,6 +1,14 @@
 {
-  "maj": "2026-12-04T05:57:54.756Z",
+  "maj": "2026-12-05T14:23:22.770Z",
   "videos": [
+    {
+      "id": "dWhOKbG_hb8",
+      "titre": "La conférence de presse avant Le Mans",
+      "date": "2026-12-04",
+      "source": "Paris FC",
+      "url": "https://www.youtube.com/watch?v=dWhOKbG_hb8",
+      "type": "presse"
+    },
     {
       "id": "mybvZa4DeCk",
       "titre": "J10 - Le Grand Format de Stade Français Paris / Vannes",
@@ -24,14 +32,6 @@
       "source": "Paris FC",
       "url": "https://www.youtube.com/watch?v=D3E2sTAO2pM",
       "type": "match"
-    },
-    {
-      "id": "uGeys2RWYgI",
-      "titre": "Le point presse avant Angers (J11)",
-      "date": "2026-11-20",
-      "source": "Paris FC",
-      "url": "https://www.youtube.com/watch?v=uGeys2RWYgI",
-      "type": "presse"
     },
     {
       "id": "C1Ca4lTXAf8",
