@@ -1,6 +1,14 @@
 {
-  "maj": "2026-12-10T20:53:53.906Z",
+  "maj": "2026-12-11T21:58:37.325Z",
   "videos": [
+    {
+      "id": "E0hGmq7EWOc",
+      "titre": "La conférence de presse avant PSG - PARIS FC I Ligue 1 McDonald's",
+      "date": "2026-12-11",
+      "source": "Paris FC",
+      "url": "https://www.youtube.com/watch?v=E0hGmq7EWOc",
+      "type": "presse"
+    },
     {
       "id": "dWhOKbG_hb8",
       "titre": "La conférence de presse avant Le Mans",
