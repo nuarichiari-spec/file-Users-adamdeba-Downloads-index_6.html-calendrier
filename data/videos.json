@@ -1,6 +1,22 @@
 {
-  "maj": "2026-12-18T11:20:00.490Z",
+  "maj": "2026-12-19T10:47:01.062Z",
   "videos": [
+    {
+      "id": "j-bLuDnv2lQ",
+      "titre": "Le point presse avant Sochaux !",
+      "date": "2026-12-18",
+      "source": "Paris FC",
+      "url": "https://www.youtube.com/watch?v=j-bLuDnv2lQ",
+      "type": "presse"
+    },
+    {
+      "id": "4-6c-1Ph4Mo",
+      "titre": "Le point presse avant Sochaux | Coupe de France",
+      "date": "2026-12-18",
+      "source": "Paris FC",
+      "url": "https://www.youtube.com/watch?v=4-6c-1Ph4Mo",
+      "type": "presse"
+    },
     {
       "id": "E0hGmq7EWOc",
       "titre": "La conférence de presse avant PSG - PARIS FC I Ligue 1 McDonald's",
@@ -24,14 +40,6 @@
       "source": "Stade Français",
       "url": "https://www.youtube.com/watch?v=mybvZa4DeCk",
       "type": "match"
-    },
-    {
-      "id": "IBTq1wd6_mw",
-      "titre": "Le point presse avant Brest (J12)",
-      "date": "2026-11-26",
-      "source": "Paris FC",
-      "url": "https://www.youtube.com/watch?v=IBTq1wd6_mw",
-      "type": "presse"
     },
     {
       "id": "C1Ca4lTXAf8",
