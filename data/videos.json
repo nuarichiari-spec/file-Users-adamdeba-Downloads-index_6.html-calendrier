@@ -1,6 +1,14 @@
 {
-  "maj": "2026-12-20T10:51:02.829Z",
+  "maj": "2026-12-21T12:59:36.510Z",
   "videos": [
+    {
+      "id": "e8llEJ8qIH8",
+      "titre": "J12 - Le Grand Format de Stade Français Paris / Toulouse",
+      "date": "2026-12-21",
+      "source": "Stade Français",
+      "url": "https://www.youtube.com/watch?v=e8llEJ8qIH8",
+      "type": "match"
+    },
     {
       "id": "j-bLuDnv2lQ",
       "titre": "Le point presse avant Sochaux !",
@@ -23,14 +31,6 @@
       "date": "2026-12-11",
       "source": "Paris FC",
       "url": "https://www.youtube.com/watch?v=E0hGmq7EWOc",
-      "type": "presse"
-    },
-    {
-      "id": "dWhOKbG_hb8",
-      "titre": "La conférence de presse avant Le Mans",
-      "date": "2026-12-04",
-      "source": "Paris FC",
-      "url": "https://www.youtube.com/watch?v=dWhOKbG_hb8",
       "type": "presse"
     },
     {
